@@ -1,0 +1,57 @@
+[
+  {
+    "id": 1,
+    "title": "E-Commerce Bridal Website",
+    "subtitle": "3rd Year Project",
+    "description": "A comprehensive e-commerce platform for bridal and jewellery products with listings, cart, authentication, secure payments, virtual try-on, skin tone detection, and customer reviews.",
+    "technologies": ["ReactJS", "MongoDB", "NodeJS", "ExpressJS", "OpenCV"],
+    "categories": ["Fullstack", "E-commerce"],
+    "image": "projects/github.jpg",
+    "liveLink": "",
+    "githubLink": "https://github.com/HashmathTitus"
+  },
+  {
+    "id": 2,
+    "title": "Fitness Management System",
+    "subtitle": "2nd Year Project",
+    "description": "A fitness platform including BMI tracking, workout scheduling, trainer selection, gym shop, secure payment integration, profile management, and progress tracking.",
+    "technologies": ["ReactJS", "MongoDB", "NodeJS", "ExpressJS"],
+    "categories": ["Fullstack"],
+    "image": "projects/github.jpg",
+    "liveLink": "",
+    "githubLink": "https://github.com/HashmathTitus"
+  },
+  {
+    "id": 3,
+    "title": "Student Management System",
+    "subtitle": "2nd Year Project / Freelance",
+    "description": "A web-based system for student and teacher management with CRUD functionality, authentication, role-based access, and admin-friendly records.",
+    "technologies": ["ReactJS", "MongoDB", "NodeJS", "ExpressJS"],
+    "categories": ["Fullstack"],
+    "image": "projects/github.jpg",
+    "liveLink": "",
+    "githubLink": "https://github.com/HashmathTitus"
+  },
+  {
+    "id": 4,
+    "title": "Food Delivery App",
+    "subtitle": "3rd Year Project",
+    "description": "A food delivery platform with separate client, admin, and driver panels supporting order placement, management, and delivery tracking.",
+    "technologies": ["React Native", "Firebase"],
+    "categories": ["Mobile"],
+    "image": "projects/github.jpg",
+    "liveLink": "",
+    "githubLink": "https://github.com/HashmathTitus"
+  },
+  {
+    "id": 5,
+    "title": "Hospital Management System",
+    "subtitle": "1st Year Project",
+    "description": "A healthcare management system for patient records, doctor scheduling, prescriptions, appointments, channeling, and inventory tracking.",
+    "technologies": ["Java", "MySQL"],
+    "categories": ["Fullstack"],
+    "image": "projects/github.jpg",
+    "liveLink": "",
+    "githubLink": "https://github.com/HashmathTitus"
+  }
+]

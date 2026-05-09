@@ -1,0 +1,114 @@
+.experience {
+  position: relative;
+  padding: 6rem 0;
+}
+
+.experience-subtitle {
+  font-family: Inter, sans-serif;
+  text-align: center;
+  color: var(--text-secondary);
+  font-size: 1.05rem;
+  max-width: 760px;
+  margin: -2rem auto 3rem;
+}
+
+.experience-list {
+  display: grid;
+  gap: 1.75rem;
+}
+
+.experience-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 20px;
+  padding: 2rem;
+  backdrop-filter: blur(10px);
+  box-shadow: var(--shadow);
+}
+
+.experience-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.experience-role,
+.experience-meta span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.experience-role {
+  color: var(--primary-color);
+  font-family: Inter, sans-serif;
+  font-weight: 700;
+  margin-bottom: 0.4rem;
+}
+
+.experience-company {
+  font-size: 1.35rem;
+  color: var(--text-primary);
+}
+
+.experience-meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.4rem;
+  color: var(--text-secondary);
+  font-family: Inter, sans-serif;
+  font-size: 0.95rem;
+}
+
+.experience-description {
+  font-family: Inter, sans-serif;
+  color: var(--text-secondary);
+  margin-bottom: 1rem;
+}
+
+.experience-points {
+  padding-left: 1.25rem;
+  margin-bottom: 1.25rem;
+  color: var(--text-secondary);
+  font-family: Inter, sans-serif;
+}
+
+.experience-points li + li {
+  margin-top: 0.55rem;
+}
+
+.experience-tech {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.experience-tech-pill {
+  font-family: Inter, sans-serif;
+  background: rgba(139, 92, 246, 0.08);
+  border: 1px solid var(--border-color);
+  border-radius: 999px;
+  color: var(--text-primary);
+  padding: 0.45rem 0.85rem;
+  font-size: 0.85rem;
+}
+
+@media (max-width: 768px) {
+  .experience {
+    padding: 4rem 0;
+  }
+
+  .experience-top {
+    flex-direction: column;
+  }
+
+  .experience-meta {
+    align-items: flex-start;
+  }
+
+  .experience-card {
+    padding: 1.5rem;
+  }
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "category": "Frontend Development",
+    "icon": "react",
+    "skills": ["React.js", "Next.js", "JavaScript", "TypeScript", "HTML5", "CSS3", "Tailwind CSS", "Material UI"]
+  },
+  {
+    "id": 2,
+    "category": "Backend Development",
+    "icon": "server",
+    "skills": ["Node.js", "Express.js", "Java", "Python"]
+  },
+  {
+    "id": 3,
+    "category": "Database Management",
+    "icon": "database",
+    "skills": ["MongoDB", "MySQL", "SQL"]
+  },
+  {
+    "id": 4,
+    "category": "Mobile Development",
+    "icon": "mobile",
+    "skills": ["React Native", "Firebase"]
+  },
+  {
+    "id": 5,
+    "category": "UI/UX and Design",
+    "icon": "palette",
+    "skills": ["Figma", "Canva", "Photoshop", "Adobe XD"]
+  },
+  {
+    "id": 6,
+    "category": "Tools and Version Control",
+    "icon": "tool",
+    "skills": ["Git", "GitHub", "Postman", "Google Maps API", "Visual Studio Code"]
+  },
+  {
+    "id": 7,
+    "category": "Soft Skills",
+    "icon": "user",
+    "skills": ["Problem Solving", "Analytical Thinking", "Team Collaboration", "Communication", "Fast Learning", "Time Management"]
+  }
+]

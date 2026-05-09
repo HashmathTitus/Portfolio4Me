@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "title": "Full Stack Web Development Course",
+    "issuer": "Udemy",
+    "date": "2024",
+    "description": "Complete full stack development with React, Node.js, and MongoDB.",
+    "image": "certificates/FrontendWeb.png"
+  },
+  {
+    "id": 2,
+    "title": "GitHub Professional Certificate",
+    "issuer": "GitHub",
+    "date": "2024",
+    "description": "GitHub fundamentals and version control expertise.",
+    "image": "certificates/AppSec.png"
+  },
+  {
+    "id": 3,
+    "title": "HTML5 & CSS3 Complete Course",
+    "issuer": "Udemy",
+    "date": "2024",
+    "description": "Advanced HTML5 and CSS3 for modern web development.",
+    "image": "certificates/frontendHTML.png"
+  },
+  {
+    "id": 4,
+    "title": "Python Fundamentals",
+    "issuer": "Codecademy",
+    "date": "2023",
+    "description": "Python programming basics and intermediate concepts.",
+    "image": "certificates/Bpython.png"
+  },
+  {
+    "id": 5,
+    "title": "Frontend CSS Specialist",
+    "issuer": "Frontend Masters",
+    "date": "2024",
+    "description": "Advanced CSS techniques and design patterns.",
+    "image": "certificates/FrontCSS.png"
+  },
+  {
+    "id": 6,
+    "title": "Application Security",
+    "issuer": "Coursera",
+    "date": "2024",
+    "description": "Security best practices for web applications.",
+    "image": "certificates/AppSec.png"
+  },
+  {
+    "id": 7,
+    "title": "Machine Learning Algorithms",
+    "issuer": "Coursera",
+    "date": "2023",
+    "description": "Basic and intermediate machine learning algorithms.",
+    "image": "certificates/BasicMLAlg.png"
+  },
+  {
+    "id": 8,
+    "title": "Artificial Intelligence Fundamentals",
+    "issuer": "IBM",
+    "date": "2024",
+    "description": "Introduction to AI and its applications.",
+    "image": "certificates/AI.png"
+  }
+]

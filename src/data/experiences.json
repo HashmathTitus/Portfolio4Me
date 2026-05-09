@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "title": "Intern Software Engineer",
+    "company": "Codrizon",
+    "duration": "Nov 2024 - Aug 2025",
+    "location": "Colombo, Sri Lanka",
+    "description": "Contributed to real-world web applications including cargo transport management and digital memorial platforms",
+    "points": [
+      "Developed web-based applications for cargo transport management in Saudi Arabia and Sri Lanka",
+      "Contributed to a digital memorial platform where users can share memories, grievances, and condolence notes",
+      "Built intuitive frontend interfaces and implemented responsive UI components",
+      "Integrated APIs and optimized application functionality for better user experience"
+    ],
+    "technologies": ["Next.js", "TypeScript", "Redux Toolkit", "Node.js", "Express.js", "MongoDB", "Tailwind CSS", "Material UI", "Google Maps API", "Postman"]
+  },
+  {
+    "id": 2,
+    "title": "Freelance Software Engineer",
+    "company": "Self-Employed",
+    "duration": "Feb 2024 - Oct 2024",
+    "location": "Colombo, Sri Lanka",
+    "description": "Developed full-stack web applications for various clients and projects",
+    "points": [
+      "Developed a Student Management System using ReactJS, NodeJS, ExpressJS, and MongoDB",
+      "Designed user-friendly interfaces for managing student and teacher details",
+      "Implemented backend CRUD functionality and database operations",
+      "Improved administrative record handling and user interaction"
+    ],
+    "technologies": ["ReactJS", "NodeJS", "ExpressJS", "MongoDB"]
+  }
+]

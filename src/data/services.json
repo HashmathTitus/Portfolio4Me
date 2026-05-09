@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "title": "Frontend Web Development",
+    "description": "Building responsive, modern, and user-friendly interfaces using React, Next.js, Tailwind CSS, and Material UI.",
+    "icon": "frontend"
+  },
+  {
+    "id": 2,
+    "title": "MERN Stack Development",
+    "description": "Developing full-stack web applications using MongoDB, Express.js, React, and Node.js.",
+    "icon": "fullstack"
+  },
+  {
+    "id": 3,
+    "title": "Backend & API Development",
+    "description": "Creating REST APIs, backend logic, CRUD operations, authentication flows, and database-connected services.",
+    "icon": "backend"
+  },
+  {
+    "id": 4,
+    "title": "UI/UX Design",
+    "description": "Designing clean interfaces, user flows, wireframes, and prototypes using Figma and modern design principles.",
+    "icon": "design"
+  },
+  {
+    "id": 5,
+    "title": "Database Design & Management",
+    "description": "Creating and managing MongoDB and MySQL databases for scalable and secure application data handling.",
+    "icon": "database"
+  },
+  {
+    "id": 6,
+    "title": "Mobile App Development",
+    "description": "Developing mobile application interfaces and app flows using React Native and Firebase.",
+    "icon": "mobile"
+  }
+]
