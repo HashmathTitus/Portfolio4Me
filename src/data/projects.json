@@ -1,57 +1,120 @@
 [
-  {
-    "id": 1,
-    "title": "E-Commerce Bridal Website",
-    "subtitle": "3rd Year Project",
-    "description": "A comprehensive e-commerce platform for bridal and jewellery products with listings, cart, authentication, secure payments, virtual try-on, skin tone detection, and customer reviews.",
-    "technologies": ["ReactJS", "MongoDB", "NodeJS", "ExpressJS", "OpenCV"],
-    "categories": ["Fullstack", "E-commerce"],
-    "image": "projects/github.jpg",
-    "liveLink": "",
-    "githubLink": "https://github.com/HashmathTitus"
-  },
-  {
-    "id": 2,
-    "title": "Fitness Management System",
-    "subtitle": "2nd Year Project",
-    "description": "A fitness platform including BMI tracking, workout scheduling, trainer selection, gym shop, secure payment integration, profile management, and progress tracking.",
-    "technologies": ["ReactJS", "MongoDB", "NodeJS", "ExpressJS"],
-    "categories": ["Fullstack"],
-    "image": "projects/github.jpg",
-    "liveLink": "",
-    "githubLink": "https://github.com/HashmathTitus"
-  },
-  {
-    "id": 3,
-    "title": "Student Management System",
-    "subtitle": "2nd Year Project / Freelance",
-    "description": "A web-based system for student and teacher management with CRUD functionality, authentication, role-based access, and admin-friendly records.",
-    "technologies": ["ReactJS", "MongoDB", "NodeJS", "ExpressJS"],
-    "categories": ["Fullstack"],
-    "image": "projects/github.jpg",
-    "liveLink": "",
-    "githubLink": "https://github.com/HashmathTitus"
-  },
-  {
-    "id": 4,
-    "title": "Food Delivery App",
-    "subtitle": "3rd Year Project",
-    "description": "A food delivery platform with separate client, admin, and driver panels supporting order placement, management, and delivery tracking.",
-    "technologies": ["React Native", "Firebase"],
-    "categories": ["Mobile"],
-    "image": "projects/github.jpg",
-    "liveLink": "",
-    "githubLink": "https://github.com/HashmathTitus"
-  },
-  {
-    "id": 5,
-    "title": "Hospital Management System",
-    "subtitle": "1st Year Project",
-    "description": "A healthcare management system for patient records, doctor scheduling, prescriptions, appointments, channeling, and inventory tracking.",
-    "technologies": ["Java", "MySQL"],
-    "categories": ["Fullstack"],
-    "image": "projects/github.jpg",
-    "liveLink": "",
-    "githubLink": "https://github.com/HashmathTitus"
-  }
+    {
+        "id":  6,
+        "title":  "CogniCare",
+        "subtitle":  "Project Overview",
+        "description":  "AI-powered cognitive screening and dementia risk analysis platform. Explore the project on GitHub.",
+        "technologies":  [
+
+                         ],
+        "categories":  [
+                           "AI/ML"
+                       ],
+        "image":  "",
+        "liveLink":  "",
+        "githubLink":  "https://github.com/HashmathAl-Hazan/CogniCare-AI-Powered-Cognitive-Screening-Dementia-Risk-Analysis-Platform"
+    },
+    {
+        "id":  1,
+        "title":  "Bridal Vision Studio",
+        "subtitle":  "3rd Year Project",
+        "description":  "A comprehensive e-commerce platform for bridal and jewellery products with listings, cart, authentication, secure payments, virtual try-on, skin tone detection, and customer reviews.",
+        "technologies":  [
+                             "ReactJS",
+                             "MongoDB",
+                             "NodeJS",
+                             "ExpressJS",
+                             "OpenCV"
+                         ],
+        "categories":  [
+                           "Fullstack",
+                           "E-commerce"
+                       ],
+        "image":  "projects/github.jpg",
+        "liveLink":  "",
+        "githubLink":  "https://github.com/HashmathAl-Hazan/Bridal-Vision-Studio"
+    },
+    {
+        "id":  7,
+        "title":  "BassPath — 4-String Bass Starter",
+        "subtitle":  "Project Overview",
+        "description":  "A four-string bass starter project. Explore the project on GitHub.",
+        "technologies":  [
+
+                         ],
+        "categories":  [
+                           "Learning"
+                       ],
+        "image":  "",
+        "liveLink":  "",
+        "githubLink":  "https://github.com/HashmathAl-Hazan/BassPath_4_String_Bass_Starter"
+    },
+    {
+        "id":  3,
+        "title":  "Student Management",
+        "subtitle":  "2nd Year Project / Freelance",
+        "description":  "A web-based system for student and teacher management with CRUD functionality, authentication, role-based access, and admin-friendly records.",
+        "technologies":  [
+                             "ReactJS",
+                             "MongoDB",
+                             "NodeJS",
+                             "ExpressJS"
+                         ],
+        "categories":  [
+                           "Fullstack"
+                       ],
+        "image":  "projects/github.jpg",
+        "liveLink":  "",
+        "githubLink":  "https://github.com/HashmathAl-Hazan/Student-Management"
+    },
+    {
+        "id":  2,
+        "title":  "Fitness Management System",
+        "subtitle":  "2nd Year Project",
+        "description":  "A fitness platform including BMI tracking, workout scheduling, trainer selection, gym shop, secure payment integration, profile management, and progress tracking.",
+        "technologies":  [
+                             "ReactJS",
+                             "MongoDB",
+                             "NodeJS",
+                             "ExpressJS"
+                         ],
+        "categories":  [
+                           "Fullstack"
+                       ],
+        "image":  "projects/github.jpg",
+        "liveLink":  "",
+        "githubLink":  "https://github.com/HashmathTitus"
+    },
+    {
+        "id":  4,
+        "title":  "Food Delivery App",
+        "subtitle":  "3rd Year Project",
+        "description":  "A food delivery platform with separate client, admin, and driver panels supporting order placement, management, and delivery tracking.",
+        "technologies":  [
+                             "React Native",
+                             "Firebase"
+                         ],
+        "categories":  [
+                           "Mobile"
+                       ],
+        "image":  "projects/github.jpg",
+        "liveLink":  "",
+        "githubLink":  "https://github.com/HashmathTitus"
+    },
+    {
+        "id":  5,
+        "title":  "Hospital Management System",
+        "subtitle":  "1st Year Project",
+        "description":  "A healthcare management system for patient records, doctor scheduling, prescriptions, appointments, channeling, and inventory tracking.",
+        "technologies":  [
+                             "Java",
+                             "MySQL"
+                         ],
+        "categories":  [
+                           "Fullstack"
+                       ],
+        "image":  "projects/github.jpg",
+        "liveLink":  "",
+        "githubLink":  "https://github.com/HashmathTitus"
+    }
 ]

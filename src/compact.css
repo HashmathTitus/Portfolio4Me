@@ -1,0 +1,94 @@
+/* Scoped density adjustments; hero composition and component visual treatments stay intact. */
+.App main > section:not(.hero) { padding-top: 28px; padding-bottom: 28px; min-height: 0; scroll-margin-top: 100px; }
+.App main > .contact { padding-bottom: 0; }
+.App .section-title { margin-bottom: 20px; }
+.App .about-wrapper { min-height: 0; padding: 0; }
+.App .about-content p { margin-bottom: 20px; }
+.App .about-content p:last-child { margin-bottom: 0; }
+.App .skills-subtitle, .App .services-subtitle, .App .experience-subtitle, .App .section-header { margin-bottom: 20px; }
+.App .skill-tabs, .App .project-categories { margin-bottom: 20px; }
+.App .projects-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; margin-top: 0; align-items: start; }
+.App .services-grid, .App .certificates-grid, .App .technical-grid-3, .App .soft-skills-grid { gap: 18px; align-items: start; }
+.App .service-card-professional, .App .skill-category-card, .App .soft-skill-card-compact, .App .certificate-card { padding: 20px; }
+.App .project-card { cursor: auto; }
+.App .project-image-wrapper { height: auto; aspect-ratio: 16 / 9; }
+.App .project-image-symbol { width: 48px; height: 48px; aspect-ratio: 1; margin: 20px 24px 0; border-radius: 12px; }
+.App .project-content { display: flex; flex-direction: column; gap: 8px; }
+.App .project-title-new { overflow-wrap: anywhere; }
+.App .project-card details, .App .project-card summary { color: var(--text-secondary); font-family: Outfit, sans-serif; }
+.App .project-card summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; color: var(--primary-color); }
+.App .project-card details p { margin-bottom: 12px; }
+.App .project-action-links { margin-top: auto; }
+.App .action-link-icon, .App .contact-link-hero, .App .footer-social-icon { min-width: 44px; min-height: 44px; }
+.App .hero-contacts, .App .footer-social { flex-wrap: wrap; }
+.resume-actions { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 16px; margin: 20px 0; font-family: Outfit, sans-serif; }
+.resume-actions a { color: var(--text-primary); }
+.resume-actions .btn-send-message-new { text-decoration: none; align-self: auto; }
+.App .footer { margin-top: 28px; }
+.App .view-more-container { margin-top: 20px; }
+.App .contact-container { width: 100%; max-width: 1200px; }
+:focus-visible { outline: 3px solid var(--primary-color); outline-offset: 4px; }
+@media (max-width: 600px) {
+  .App main > section:not(.hero) { padding-top: 18px; padding-bottom: 18px; }
+  .App .projects-grid { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  .App .certificates-grid { grid-template-columns: minmax(0, 1fr); }
+  .App .footer-social { gap: 8px; }
+}
+@media (max-width: 768px) {
+  .App .navigation { width: calc(100% - 16px); max-width: 620px; }
+  .App .navigation .nav-container { width: 100%; min-width: 0; padding: 6px; gap: 4px; }
+  .App .navigation .nav-menu { flex: 1; min-width: 0; overflow-x: auto; gap: 2px; scrollbar-width: thin; }
+  .App .navigation .nav-item { min-width: 44px; min-height: 44px; padding: 8px; justify-content: center; }
+  .App .navigation .theme-toggle-wrapper { flex-shrink: 0; padding-left: 4px; }
+  .App .navigation .theme-toggle { width: 44px; height: 44px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .hero *, .about-content p, .project-card, .section-title { animation: none !important; }
+}
+
+/* Focused hero, technical-category and equal project-card layout. */
+.App .title-highlight { background: linear-gradient(135deg, #8b5cf6, #ec4899); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+.App .hero { min-height: 0; padding-top: 128px; padding-bottom: 40px; }
+.App .hero-columns { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 40px; align-items: center; }
+.App .hero-content { min-width: 0; max-width: none; margin: 0; }
+.App .hero-support { min-width: 0; display: flex; flex-direction: column; gap: 24px; text-align: center; }
+.App .hero-profile-wrap { margin-bottom: 24px; }
+.App .hero-title-main { flex-direction: column; }
+.App .hero-title-main > span { min-width: 0; max-width: 100%; overflow-wrap: anywhere; }
+.App .hero-description { margin-bottom: 0; }
+.App .hero-support .hero-contacts { gap: 12px; margin: 0; }
+.App .hero-support .resume-actions { margin: 0; }
+.App .hero-support .resume-actions .btn-send-message-new { max-width: 100%; white-space: normal; }
+.App .hero-support .quick-stats-section { margin: 0; }
+.App .hero-support .quick-stats-horizontal { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; overflow: visible; padding: 0; }
+.App .hero-support .quick-stat-pill { min-width: 0; white-space: normal; padding: 14px 12px; }
+.App .hero-support .stat-content-pill { min-width: 0; }
+.App .skills-container { max-width: 1440px; }
+.App .skills-content { max-width: none; }
+.App .technical-categories-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+.App .technical-categories-grid .skill-category-card { padding: 18px 14px; }
+.App .technical-categories-grid .skills-list-tech { grid-template-columns: minmax(0, 1fr); }
+.App .technical-categories-grid .skill-badge-with-icon { white-space: normal; overflow: visible; }
+.App .technical-categories-grid .skill-badge-with-icon > span:last-child { min-width: 0; overflow-wrap: anywhere; }
+.App .projects-grid { grid-auto-rows: 1fr; align-items: stretch; }
+.App .projects-grid:has(details[open]) { grid-auto-rows: auto; align-items: start; }
+.App .project-card { height: 100%; min-width: 0; display: flex; flex-direction: column; }
+.App .project-card .project-content { flex: 1; }
+.App .project-card .project-title-new { flex: 0 0 auto; }
+.App .project-card .project-image-wrapper { flex-shrink: 0; }
+.App .project-card .project-image-symbol:empty { background: none; }
+.App .project-card .project-action-links { padding-top: 8px; }
+@media (max-width: 1279px) {
+  .App .technical-categories-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 979px) {
+  .App .hero-columns { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+  .App .hero-support { width: 100%; max-width: 520px; margin-inline: auto; }
+  .App .technical-categories-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 639px) {
+  .App .hero { padding-top: 100px; padding-bottom: 28px; }
+  .App .hero-container { padding-inline: 16px; }
+  .App .technical-categories-grid { grid-template-columns: minmax(0, 1fr); }
+}

@@ -1,14 +1,13 @@
 import { useState, useEffect } from 'react'
+import { MotionConfig } from 'framer-motion'
 import { ThemeProvider } from './context/ThemeContext'
 import './App.css'
 import Navigation from './components/Navigation'
 import Hero from './components/Hero'
-import About from './components/About'
 import Experience from './components/Experience'
 import Skills from './components/Skills'
 import Services from './components/Services'
 import Projects from './components/Projects'
-import Certificates from './components/Certificates'
 import Contact from './components/Contact'
 import CustomCursor from './components/CustomCursor'
 import StarryBackground from './components/StarryBackground'
@@ -20,45 +19,46 @@ function App() {
 
   useEffect(() => {
     const handleScroll = () => {
-      const sections = ['home', 'about', 'experience', 'skills', 'services', 'projects', 'certificates', 'contact']
-      const scrollPosition = window.scrollY + 100
+      const sections = ['home', 'experience', 'skills', 'services', 'projects', 'contact']
+      const scrollPosition = window.scrollY + 110
+      let current = 'home'
 
       for (const section of sections) {
         const element = document.getElementById(section)
         if (element) {
           const offsetTop = element.offsetTop
-          const offsetHeight = element.offsetHeight
-          if (scrollPosition >= offsetTop && scrollPosition < offsetTop + offsetHeight) {
-            setActiveSection(section)
-            break
-          }
+          if (scrollPosition >= offsetTop) current = section
         }
       }
+      if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) current = 'contact'
+      setActiveSection(current)
     }
-
-    window.addEventListener('scroll', handleScroll)
-    return () => window.removeEventListener('scroll', handleScroll)
+    handleScroll()
+    window.addEventListener('scroll', handleScroll, { passive: true })
+    window.addEventListener('resize', handleScroll)
+    return () => {
+      window.removeEventListener('scroll', handleScroll)
+      window.removeEventListener('resize', handleScroll)
+    }
   }, [])
 
   return (
     <ThemeProvider>
       <Seo />
-      <div className="App">
+      <MotionConfig reducedMotion="user"><div className="App">
         <CustomCursor />
         <StarryBackground />
         <WaterAnimation />
         <Navigation activeSection={activeSection} />
         <main>
           <Hero />
-          <About />
           <Experience />
           <Skills />
           <Services />
           <Projects />
-          <Certificates />
           <Contact />
         </main>
-      </div>
+      </div></MotionConfig>
     </ThemeProvider>
   )
 }

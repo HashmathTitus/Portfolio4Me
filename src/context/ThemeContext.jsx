@@ -10,6 +10,8 @@ export const useTheme = () => {
   return context
 }
 
+// Existing provider accepts arbitrary React children.
+// eslint-disable-next-line react/prop-types
 export const ThemeProvider = ({ children }) => {
   const [theme, setTheme] = useState(() => {
     const savedTheme = localStorage.getItem('theme')

@@ -1,0 +1,15 @@
+.portfolio-rating { max-width: 620px; margin: 24px auto; padding: 24px; border-radius: 20px; border: 1px solid var(--border-color); background: var(--bg-card); box-shadow: var(--shadow); font-family: Outfit, sans-serif; }
+.portfolio-rating h3 { color: var(--text-primary); font-size: 1.4rem; }
+.portfolio-rating p { color: var(--text-secondary); margin: 8px 0; }
+.portfolio-rating fieldset { border: 0; margin: 12px 0; }
+.portfolio-rating legend { color: var(--text-primary); }
+.rating-stars { display: flex; gap: 4px; }
+.rating-stars label { position: relative; display: grid; place-items: center; width: 44px; height: 44px; cursor: pointer; color: var(--text-secondary); font-size: 32px; border-radius: 8px; }
+.rating-stars input { position: absolute; inset: 0; opacity: 0; width: 100%; height: 100%; cursor: pointer; }
+.rating-stars .chosen { color: var(--primary-color); }
+.rating-stars label:hover { background: var(--bg-secondary); }
+.rating-stars label:focus-within { outline: 3px solid var(--primary-color); outline-offset: 2px; }
+.portfolio-rating button:disabled { opacity: 0.6; cursor: default; }
+.portfolio-rating small { color: var(--text-secondary); display: block; margin-top: 12px; }
+.rating-challenge { max-width: 100%; overflow: auto; }
+@media (max-width: 660px) { .portfolio-rating { margin: 20px 16px; padding: 16px; } }

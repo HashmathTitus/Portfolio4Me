@@ -67,35 +67,43 @@ const WaterAnimation = () => {
     ]
 
     let animationId
-    let startTime = Date.now()
+    const startTime = Date.now()
+    const motionQuery = matchMedia('(prefers-reduced-motion: reduce)')
 
     function animate() {
-      const currentTime = Date.now() - startTime
+      const currentTime = motionQuery.matches ? 0 : Date.now() - startTime
       ctx.clearRect(0, 0, canvas.width, canvas.height)
 
       waves.forEach(wave => {
         wave.draw(currentTime)
       })
 
-      animationId = requestAnimationFrame(animate)
+      if (!document.hidden && !motionQuery.matches) animationId = requestAnimationFrame(animate)
     }
 
-    animate()
+    const resume = () => { cancelAnimationFrame(animationId); if (!document.hidden) animate() }
+    resume()
+    document.addEventListener('visibilitychange', resume)
+    motionQuery.addEventListener('change', resume)
 
     const handleResize = () => {
       canvas.width = window.innerWidth
       canvas.height = window.innerHeight
+      waves.forEach((wave, index) => { wave.y = canvas.height * (0.7 + index * 0.05) })
+      resume()
     }
 
     window.addEventListener('resize', handleResize)
 
     return () => {
       cancelAnimationFrame(animationId)
+      document.removeEventListener('visibilitychange', resume)
+      motionQuery.removeEventListener('change', resume)
       window.removeEventListener('resize', handleResize)
     }
   }, [])
 
-  return <canvas ref={canvasRef} className="water-animation" />
+  return <canvas ref={canvasRef} className="water-animation" aria-hidden="true" />
 }
 
 export default WaterAnimation

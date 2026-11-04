@@ -1,12 +1,16 @@
-import { useState } from 'react'
+import { lazy, Suspense, useState } from 'react'
 import { motion } from 'framer-motion'
-import { FaEnvelope, FaLinkedin, FaGithub, FaTelegram, FaPaperPlane } from 'react-icons/fa'
+import { FaPaperPlane } from 'react-icons/fa'
+import SocialLinks from './SocialLinks'
+import ResumeActions from './ResumeActions'
 import site from '../data/site.json'
 import { logger } from '../utils/browserLogger'
 import './Contact.css'
 
+const PortfolioRating = lazy(() => import('./PortfolioRating'))
+
 const Contact = () => {
-  const { contact, person } = site
+  const { person } = site
   const year = new Date().getFullYear()
   const [formData, setFormData] = useState({
     name: '',
@@ -69,24 +73,13 @@ const Contact = () => {
         </motion.div>
       </div>
 
+      <ResumeActions />
+      {import.meta.env.VITE_SUPABASE_URL && import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY && import.meta.env.VITE_TURNSTILE_SITE_KEY && <Suspense fallback={null}><PortfolioRating /></Suspense>}
       <footer className="footer">
         <div className="footer-content">
-          <p className="footer-copyright">© {year} {person.copyrightName}. All rights reserved.</p>
+          <p className="footer-copyright">Â© {year} {person.copyrightName}. All rights reserved.</p>
           <div className="footer-social">
-            <a href={contact.linkedin} target="_blank" rel="noopener noreferrer" className="footer-social-icon" aria-label="LinkedIn">
-              <FaLinkedin />
-            </a>
-            <a href={contact.github} target="_blank" rel="noopener noreferrer" className="footer-social-icon" aria-label="GitHub">
-              <FaGithub />
-            </a>
-            <a href={`mailto:${contact.email}`} className="footer-social-icon" aria-label="Email">
-              <FaEnvelope />
-            </a>
-            {contact.telegram ? (
-              <a href={contact.telegram} target="_blank" rel="noopener noreferrer" className="footer-social-icon" aria-label="Telegram">
-                <FaTelegram />
-              </a>
-            ) : null}
+            <SocialLinks className="footer-social-icon" />
           </div>
         </div>
       </footer>

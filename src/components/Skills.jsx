@@ -65,7 +65,7 @@ const Skills = () => {
         <AnimatePresence mode="wait">
           {activeTab === 'Technical' && (
             <motion.div key="technical" className="skills-content" initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -20 }} transition={{ duration: 0.3 }}>
-              <div className="technical-grid-3">
+              <div className="technical-grid-3 technical-categories-grid">
                 {technicalSkills.map((category, index) => (
                   <motion.div key={category.id} className="skill-category-card" initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, delay: index * 0.1 }} whileHover={{ y: -5 }}>
                     <div className="category-header">

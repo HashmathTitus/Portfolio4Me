@@ -6,10 +6,13 @@
   },
   "contact": {
     "email": "hashmathalhazan@gmail.com",
-    "linkedin": "https://www.linkedin.com/in/HashmathTitus",
-    "github": "https://github.com/HashmathTitus",
+    "linkedin": "https://www.linkedin.com/in/hashmath-al-hazan/",
+    "github": "https://github.com/HashmathAl-Hazan",
+    "instagram": "https://www.instagram.com/hashmath_titus/",
+    "googleDeveloper": "https://me.developers.google.com/u/109192685374485851894",
     "telegram": ""
   },
+  "resume": { "filename": "Hashmath_Resume.pdf", "alternative": "Hashmath_AlHazan_Resume.pdf" },
   "hero": {
     "prefix": "Hashmath Al-Hazan",
     "roles": [
@@ -18,7 +21,7 @@
       "Frontend Developer"
     ],
     "tagline": "Building Modern Web & Mobile Applications",
-    "description": "Software Engineering student at SLIIT specializing in MERN Stack development, full-stack engineering, and scalable React and Node.js solutions.",
+    "description": "Software Engineering Graduate with hands-on experience in full-stack development and practical exposure to AI/ML-based application development. Experienced in building user-focused software solutions, integrating APIs, supporting machine-learning workflows, and developing responsive web systems. Strong in problem-solving, debugging, teamwork, and adapting to new technologies. Seeking opportunities in software engineering, AI-integrated application development, or entry-level AI/ML engineering roles where I can contribute to building intelligent, scalable, and impactful solutions.",
     "stats": [
       { "value": "5+", "label": "Projects Built", "icon": "projects" },
       { "value": "2", "label": "Professional Roles", "icon": "experience" },

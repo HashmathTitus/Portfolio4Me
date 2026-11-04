@@ -1,4 +1,4 @@
-import { useState, useEffect } from 'react'
+import { useState, useEffect, useRef } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import { FiX } from 'react-icons/fi'
 import certificates from '../data/certificates.json'
@@ -8,6 +8,26 @@ import './Certificates.css'
 const Certificates = () => {
   const [selectedCert, setSelectedCert] = useState(null)
   const [certs, setCerts] = useState([])
+  const dialog = useRef(null)
+
+  useEffect(() => {
+    if (!selectedCert) return
+    const trigger = document.activeElement
+    const onKey = event => {
+      if (event.key === 'Escape') setSelectedCert(null)
+      if (event.key === 'Tab') {
+        const controls = dialog.current?.querySelectorAll('button, a[href], [tabindex="0"]')
+        if (!controls?.length) return
+        const first = controls[0]
+        const last = controls[controls.length - 1]
+        if (event.shiftKey && document.activeElement === first) { event.preventDefault(); last.focus() }
+        else if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first.focus() }
+      }
+    }
+    dialog.current?.querySelector('button')?.focus()
+    document.addEventListener('keydown', onKey)
+    return () => { document.removeEventListener('keydown', onKey); trigger?.focus() }
+  }, [selectedCert])
 
   useEffect(() => {
     setCerts(
@@ -53,7 +73,7 @@ const Certificates = () => {
 
         <motion.div className="certificates-grid" variants={containerVariants} initial="hidden" whileInView="visible" viewport={{ once: true }}>
           {certs.map((cert) => (
-            <motion.div key={cert.id} className="certificate-card" variants={itemVariants} onClick={() => setSelectedCert(cert)} whileHover={{ y: -5 }}>
+            <motion.div key={cert.id} className="certificate-card" variants={itemVariants} role="button" tabIndex={0} aria-label={`View ${cert.title}`} onKeyDown={event => { if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); setSelectedCert(cert) } }} onClick={() => setSelectedCert(cert)} whileHover={{ y: -5 }}>
               <div className="cert-preview">
                 {cert.imageUrl ? <img src={cert.imageUrl} alt={cert.title} className="cert-preview-image" loading="lazy" /> : <div className="cert-icon">CERT</div>}
               </div>
@@ -69,13 +89,13 @@ const Certificates = () => {
       <AnimatePresence>
         {selectedCert && (
           <motion.div className="modal-overlay" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} onClick={() => setSelectedCert(null)}>
-            <motion.div className="modal-content" initial={{ scale: 0.5, opacity: 0 }} animate={{ scale: 1, opacity: 1 }} exit={{ scale: 0.5, opacity: 0 }} onClick={(e) => e.stopPropagation()}>
-              <button className="modal-close" onClick={() => setSelectedCert(null)}>
+            <motion.div ref={dialog} role="dialog" aria-modal="true" aria-labelledby="certificate-dialog-title" className="modal-content" initial={{ scale: 0.5, opacity: 0 }} animate={{ scale: 1, opacity: 1 }} exit={{ scale: 0.5, opacity: 0 }} onClick={(e) => e.stopPropagation()}>
+              <button className="modal-close" aria-label="Close certificate" onClick={() => setSelectedCert(null)}>
                 <FiX />
               </button>
               <div className="cert-details">
                 {selectedCert.imageUrl ? <img src={selectedCert.imageUrl} alt={selectedCert.title} className="cert-modal-image" /> : <div className="cert-icon-large">CERT</div>}
-                <h2>{selectedCert.title}</h2>
+                <h2 id="certificate-dialog-title">{selectedCert.title}</h2>
                 <p className="issuer-modal">{selectedCert.issuer}</p>
                 <p className="date-modal">{selectedCert.date}</p>
                 <p className="description-modal">{selectedCert.description}</p>

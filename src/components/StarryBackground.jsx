@@ -55,16 +55,21 @@ const StarryBackground = () => {
       stars.push(new Star())
     }
 
+    let animationId
+    const motionQuery = matchMedia('(prefers-reduced-motion: reduce)')
     function animate() {
       ctx.clearRect(0, 0, canvas.width, canvas.height)
       stars.forEach(star => {
-        star.update()
+        if (!motionQuery.matches) star.update()
         star.draw()
       })
-      requestAnimationFrame(animate)
+      if (!document.hidden && !motionQuery.matches) animationId = requestAnimationFrame(animate)
     }
 
-    animate()
+    const resume = () => { cancelAnimationFrame(animationId); if (!document.hidden) animate() }
+    resume()
+    document.addEventListener('visibilitychange', resume)
+    motionQuery.addEventListener('change', resume)
 
     const handleResize = () => {
       canvas.width = window.innerWidth
@@ -72,10 +77,15 @@ const StarryBackground = () => {
     }
 
     window.addEventListener('resize', handleResize)
-    return () => window.removeEventListener('resize', handleResize)
+    return () => {
+      cancelAnimationFrame(animationId)
+      document.removeEventListener('visibilitychange', resume)
+      motionQuery.removeEventListener('change', resume)
+      window.removeEventListener('resize', handleResize)
+    }
   }, [])
 
-  return <canvas ref={canvasRef} className="starry-background" />
+  return <canvas ref={canvasRef} className="starry-background" aria-hidden="true" />
 }
 
 export default StarryBackground

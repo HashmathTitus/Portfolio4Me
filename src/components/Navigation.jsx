@@ -1,6 +1,6 @@
 /* eslint-disable react/prop-types */
 import { motion } from 'framer-motion'
-import { FaHome, FaUserAstronaut, FaCode, FaBriefcase, FaProjectDiagram, FaAward, FaEnvelope } from 'react-icons/fa'
+import { FaHome, FaCode, FaBriefcase, FaProjectDiagram, FaEnvelope } from 'react-icons/fa'
 import './Navigation.css'
 import ThemeToggle from './ThemeToggle'
 
@@ -8,18 +8,16 @@ const Navigation = ({ activeSection }) => {
   const scrollToSection = (sectionId) => {
     const element = document.getElementById(sectionId)
     if (element) {
-      element.scrollIntoView({ behavior: 'smooth', block: 'start' })
+      element.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth', block: 'start' })
     }
   }
 
   const navItems = [
     { id: 'home', label: 'Home', icon: <FaHome /> },
-    { id: 'about', label: 'About', icon: <FaUserAstronaut /> },
     { id: 'experience', label: 'Experience', icon: <FaBriefcase /> },
     { id: 'skills', label: 'Skills', icon: <FaCode /> },
     { id: 'services', label: 'Services', icon: <FaBriefcase /> },
     { id: 'projects', label: 'Projects', icon: <FaProjectDiagram /> },
-    { id: 'certificates', label: 'Certificates', icon: <FaAward /> },
     { id: 'contact', label: 'Contact', icon: <FaEnvelope /> }
   ]
 
@@ -36,6 +34,8 @@ const Navigation = ({ activeSection }) => {
             <li key={item.id}>
               <motion.a
                 href={`#${item.id}`}
+                aria-label={item.label}
+                aria-current={activeSection === item.id ? 'location' : undefined}
                 className={`nav-item ${activeSection === item.id ? 'active' : ''}`}
                 onClick={(e) => {
                   e.preventDefault()

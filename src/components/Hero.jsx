@@ -1,7 +1,9 @@
 import { useState, useEffect } from 'react'
 import { motion } from 'framer-motion'
 import { FaBriefcase, FaCodeBranch, FaLayerGroup } from 'react-icons/fa'
-import { SiGithub, SiLinkedin, SiGmail, SiTelegram, SiMongodb } from 'react-icons/si'
+import { SiMongodb } from 'react-icons/si'
+import SocialLinks from './SocialLinks'
+import ResumeActions from './ResumeActions'
 import site from '../data/site.json'
 import profileImage from '../assets/profile/image.jpg'
 import './Hero.css'
@@ -10,7 +12,7 @@ const roles = site.hero.roles
 
 const Hero = () => {
   const [currentRole, setCurrentRole] = useState(0)
-  const { contact, hero, person } = site
+  const { hero, person } = site
 
   const statIcons = {
     projects: <FaCodeBranch />,
@@ -30,26 +32,13 @@ const Hero = () => {
 
   return (
     <section id="home" className="hero">
-      <div className="hero-container">
+      <div className="hero-container hero-columns">
         <motion.div
           className="hero-content"
           initial={{ opacity: 0, y: 50 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8 }}
         >
-          <motion.div
-            className="hero-profile-wrap"
-            initial={{ opacity: 0, scale: 0.88, y: -24 }}
-            animate={{ opacity: 1, scale: 1, y: 0 }}
-            transition={{ duration: 0.8, delay: 0.1 }}
-          >
-            <div className="hero-profile-orbit hero-profile-orbit-one" />
-            <div className="hero-profile-orbit hero-profile-orbit-two" />
-            <div className="hero-profile-frame">
-              <img src={profileImage} alt={person.displayName} className="hero-profile-image" />
-            </div>
-          </motion.div>
-
           <h1 className="hero-title">
             <motion.span
               className="hero-title-main"
@@ -77,28 +66,29 @@ const Hero = () => {
           >
             {hero.description}
           </motion.p>
-
+        </motion.div>
+        <div className="hero-support">
+          <motion.div
+            className="hero-profile-wrap"
+            initial={{ opacity: 0, scale: 0.88, y: -24 }}
+            animate={{ opacity: 1, scale: 1, y: 0 }}
+            transition={{ duration: 0.8, delay: 0.1 }}
+          >
+            <div className="hero-profile-orbit hero-profile-orbit-one" />
+            <div className="hero-profile-orbit hero-profile-orbit-two" />
+            <div className="hero-profile-frame">
+              <img src={profileImage} alt={person.displayName} className="hero-profile-image" />
+            </div>
+          </motion.div>
           <motion.div
             className="hero-contacts"
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.7 }}
           >
-            <motion.a href={`mailto:${contact.email}`} className="contact-link-hero" whileHover={{ scale: 1.05, y: -2 }} whileTap={{ scale: 0.95 }}>
-              <SiGmail />
-            </motion.a>
-            <motion.a href={contact.linkedin} target="_blank" rel="noopener noreferrer" className="contact-link-hero" whileHover={{ scale: 1.05, y: -2 }} whileTap={{ scale: 0.95 }}>
-              <SiLinkedin />
-            </motion.a>
-            <motion.a href={contact.github} target="_blank" rel="noopener noreferrer" className="contact-link-hero" whileHover={{ scale: 1.05, y: -2 }} whileTap={{ scale: 0.95 }}>
-              <SiGithub />
-            </motion.a>
-            {contact.telegram ? (
-              <motion.a href={contact.telegram} target="_blank" rel="noopener noreferrer" className="contact-link-hero" whileHover={{ scale: 1.05, y: -2 }} whileTap={{ scale: 0.95 }}>
-                <SiTelegram />
-              </motion.a>
-            ) : null}
+            <SocialLinks className="contact-link-hero" />
           </motion.div>
+          <ResumeActions />
 
           <motion.div
             className="quick-stats-section"
@@ -125,7 +115,7 @@ const Hero = () => {
               ))}
             </div>
           </motion.div>
-        </motion.div>
+        </div>
       </div>
     </section>
   )

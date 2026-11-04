@@ -1,0 +1,3 @@
+[functions.portfolio-ratings]
+# Public summary shares the handler; all private operations verify the JWT with Auth.
+verify_jwt = false

@@ -120,3 +120,8 @@ If Rollup optional native binary fails on Windows: reinstall Node for your CPU a
 ## License
 
 Personal / learning use.
+# Focused portfolio update
+
+See [portfolio configuration and shared ratings setup](docs/portfolio-update.md) for
+layout changes, supplied links, résumé replacement, Supabase migrations, server
+secrets, Turnstile setup, and validation limitations.
